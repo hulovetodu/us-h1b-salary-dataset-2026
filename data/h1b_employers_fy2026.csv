@@ -1,0 +1,448 @@
+company_name,company_slug,fiscal_year,certified_lca_filings,median_base_wage_usd,top_state_abbr,top_state_name,distinct_soc_roles,salarydata_url
+Amazon,amazon,2026,7841,153600,WA,Washington,60,https://salarydata.info/companies/amazon
+Ernst & Young,ernst-young,2026,4197,151743,TX,Texas,27,https://salarydata.info/companies/ernst-young
+Apple,apple,2026,3987,171600,CA,California,59,https://salarydata.info/companies/apple
+Cognizant,cognizant,2026,3465,113797,TX,Texas,24,https://salarydata.info/companies/cognizant
+Google,google,2026,3048,194000,CA,California,46,https://salarydata.info/companies/google
+Microsoft,microsoft,2026,2914,180710,WA,Washington,33,https://salarydata.info/companies/microsoft
+Meta,meta,2026,2629,214032,CA,California,51,https://salarydata.info/companies/meta
+Infosys,infosys,2026,2546,92581,TX,Texas,20,https://salarydata.info/companies/infosys
+Deloitte,deloitte,2026,2403,144680,TX,Texas,23,https://salarydata.info/companies/deloitte
+JPMorgan Chase,jpmorgan-chase,2026,1837,160000,NY,New York,35,https://salarydata.info/companies/jpmorgan-chase
+Tata Consultancy Services,tata-consultancy-services,2026,1836,91874,TX,Texas,17,https://salarydata.info/companies/tata-consultancy-services
+NVIDIA,nvidia,2026,1265,188293,CA,California,32,https://salarydata.info/companies/nvidia
+Fidelity Investments,fidelity,2026,1246,125119,NC,North Carolina,19,https://salarydata.info/companies/fidelity
+Compunnel Software Group,compunnel-software-group,2026,1195,113000,TX,Texas,20,https://salarydata.info/companies/compunnel-software-group
+Tesla,tesla,2026,1185,153750,CA,California,40,https://salarydata.info/companies/tesla
+Intel,intel,2026,1176,133432,OR,Oregon,20,https://salarydata.info/companies/intel
+Goldman Sachs,goldman-sachs,2026,1076,115100,TX,Texas,32,https://salarydata.info/companies/goldman-sachs
+Wipro,wipro,2026,1070,106538,TX,Texas,19,https://salarydata.info/companies/wipro
+Capgemini,capgemini,2026,1042,131602,TX,Texas,19,https://salarydata.info/companies/capgemini
+PayPal,paypal,2026,954,169576,CA,California,27,https://salarydata.info/companies/paypal
+Salesforce,salesforce,2026,906,201047,CA,California,27,https://salarydata.info/companies/salesforce
+TT Commerce & Global Services,tt-commerce-global-services,2026,905,195686,CA,California,47,https://salarydata.info/companies/tt-commerce-global-services
+Accenture,accenture,2026,873,149240,TX,Texas,21,https://salarydata.info/companies/accenture
+Cisco,cisco,2026,844,137000,CA,California,63,https://salarydata.info/companies/cisco
+Qualcomm,qualcomm,2026,822,152506,CA,California,16,https://salarydata.info/companies/qualcomm
+LinkedIn,linkedin,2026,821,179079,CA,California,17,https://salarydata.info/companies/linkedin
+HCL,hcl,2026,804,122724,TX,Texas,17,https://salarydata.info/companies/hcl
+Walmart,walmart,2026,797,150080,CA,California,19,https://salarydata.info/companies/walmart
+Adobe,adobe,2026,787,178000,CA,California,36,https://salarydata.info/companies/adobe
+Mphasis,mphasis,2026,737,120000,TX,Texas,17,https://salarydata.info/companies/mphasis
+LTIMindtree,ltimindtree,2026,712,100798,TX,Texas,17,https://salarydata.info/companies/ltimindtree
+Capital One,capital-one,2026,642,148971,VA,Virginia,8,https://salarydata.info/companies/capital-one
+Citi,citi,2026,604,159723,TX,Texas,24,https://salarydata.info/companies/citi
+IBM,ibm,2026,600,129650,TX,Texas,23,https://salarydata.info/companies/ibm
+PwC,pwc,2026,540,179000,NY,New York,21,https://salarydata.info/companies/pwc
+eBay,ebay,2026,496,193190,CA,California,26,https://salarydata.info/companies/ebay
+Morgan Stanley,morgan-stanley,2026,491,166260,NY,New York,25,https://salarydata.info/companies/morgan-stanley
+Oracle,oracle,2026,470,140920,TX,Texas,22,https://salarydata.info/companies/oracle
+Visa,visa,2026,466,152200,TX,Texas,24,https://salarydata.info/companies/visa
+University of Michigan,university-of-michigan,2026,425,72771,MI,Michigan,87,https://salarydata.info/companies/university-of-michigan
+Grandison Management,grandison-management,2026,409,71968,IL,Illinois,2,https://salarydata.info/companies/grandison-management
+People Tech Group,people-tech-group,2026,406,117749,WA,Washington,9,https://salarydata.info/companies/people-tech-group
+Intuit,intuit,2026,387,179418,CA,California,25,https://salarydata.info/companies/intuit
+TikTok,tiktok,2026,378,210000,CA,California,35,https://salarydata.info/companies/tiktok
+Randstad Digital,randstad-digital,2026,371,132000,NC,North Carolina,10,https://salarydata.info/companies/randstad-digital
+Cummins,cummins,2026,369,103200,IN,Indiana,35,https://salarydata.info/companies/cummins
+Uber,uber,2026,356,199800,CA,California,23,https://salarydata.info/companies/uber
+Ford Motor,ford-motor,2026,348,128710,MI,Michigan,21,https://salarydata.info/companies/ford-motor
+General Motors,general-motors,2026,348,150000,MI,Michigan,27,https://salarydata.info/companies/general-motors
+AT&T Services,at-t-services,2026,338,167126,TX,Texas,14,https://salarydata.info/companies/at-t-services
+Infinite Computer Solutions,infinite-computer-solutions,2026,331,110000,TX,Texas,14,https://salarydata.info/companies/infinite-computer-solutions
+Wells Fargo,wells-fargo,2026,323,149781,NC,North Carolina,20,https://salarydata.info/companies/wells-fargo
+Rivian Automotive,rivian-automotive,2026,320,152740,CA,California,22,https://salarydata.info/companies/rivian-automotive
+GEICO,government-employee-insurance-geico,2026,318,175583,TX,Texas,3,https://salarydata.info/companies/government-employee-insurance-geico
+ServiceNow,servicenow,2026,311,165096,CA,California,22,https://salarydata.info/companies/servicenow
+McKinsey & Company,mckinsey-united-states,2026,303,192000,NY,New York,14,https://salarydata.info/companies/mckinsey-united-states
+Brookhaven National Laboratory,brookhaven-national-laboratory,2026,299,119038,NY,New York,22,https://salarydata.info/companies/brookhaven-national-laboratory
+UST Global,ust-global,2026,286,112028,TX,Texas,11,https://salarydata.info/companies/ust-global
+Kforce,kforce,2026,282,125694,TX,Texas,18,https://salarydata.info/companies/kforce
+Cgi Technologies And Solutions,cgi-technologies-and-solutions,2026,281,112330,TX,Texas,12,https://salarydata.info/companies/cgi-technologies-and-solutions
+Tech Mahindra (Americas),tech-mahindra-americas,2026,281,115170,TX,Texas,15,https://salarydata.info/companies/tech-mahindra-americas
+Barclays Services,barclays-services,2026,278,162674,NJ,New Jersey,19,https://salarydata.info/companies/barclays-services
+Charter Communications,charter-communications,2026,273,122595,CO,Colorado,13,https://salarydata.info/companies/charter-communications
+Advanced Micro Devices,advanced-micro-devices,2026,265,154606,TX,Texas,15,https://salarydata.info/companies/advanced-micro-devices
+Regeneron Pharmaceuticals,regeneron-pharmaceuticals,2026,263,153063,NY,New York,28,https://salarydata.info/companies/regeneron-pharmaceuticals
+Bank National Association,bank-national-association,2026,254,130707,TX,Texas,13,https://salarydata.info/companies/bank-national-association
+Palo Alto Networks,palo-alto-networks,2026,252,180019,CA,California,26,https://salarydata.info/companies/palo-alto-networks
+Mayo Clinic,mayo-clinic,2026,249,89036,MN,Minnesota,31,https://salarydata.info/companies/mayo-clinic
+Trustees Of The University Of Pennsylvania,trustees-of-the-university-of-pennsylvania,2026,245,82000,PA,Pennsylvania,49,https://salarydata.info/companies/trustees-of-the-university-of-pennsylvania
+Elevance Health,elevance-health,2026,242,139985,VA,Virginia,16,https://salarydata.info/companies/elevance-health
+Wayfair,wayfair,2026,234,151614,MA,Massachusetts,21,https://salarydata.info/companies/wayfair
+Gp Technologies,gp-technologies,2026,229,95120,TX,Texas,6,https://salarydata.info/companies/gp-technologies
+Expedia,expedia,2026,227,149240,WA,Washington,13,https://salarydata.info/companies/expedia
+Fis Management Services,fis-management-services,2026,227,134347,FL,Florida,9,https://salarydata.info/companies/fis-management-services
+Pinterest,pinterest,2026,223,174304,CA,California,15,https://salarydata.info/companies/pinterest
+Virtusa,virtusa,2026,223,125560,TX,Texas,9,https://salarydata.info/companies/virtusa
+Snowflake,snowflake,2026,219,185099,CA,California,25,https://salarydata.info/companies/snowflake
+Arm,arm,2026,217,149365,TX,Texas,17,https://salarydata.info/companies/arm
+Hexaware Technologies,hexaware-technologies,2026,216,107320,VA,Virginia,12,https://salarydata.info/companies/hexaware-technologies
+Rocket Partnership,rocket-partnership,2026,215,120000,MI,Michigan,7,https://salarydata.info/companies/rocket-partnership
+Johns Hopkins University,johns-hopkins-university,2026,214,76934,MD,Maryland,48,https://salarydata.info/companies/johns-hopkins-university
+L&T Technology Services,l-t-technology-services,2026,214,95000,TX,Texas,17,https://salarydata.info/companies/l-t-technology-services
+Boston Consulting Group,boston-consulting-group,2026,213,190000,NY,New York,11,https://salarydata.info/companies/boston-consulting-group
+T-Mobile,t-mobile,2026,212,152250,WA,Washington,19,https://salarydata.info/companies/t-mobile
+Cvs Shared Services Resources,cvs-shared-services-resources,2026,207,135000,TX,Texas,10,https://salarydata.info/companies/cvs-shared-services-resources
+Hewlett Packard Enterprise,hewlett-packard-enterprise,2026,206,149542,CA,California,23,https://salarydata.info/companies/hewlett-packard-enterprise
+Siemens Industry Software,siemens-industry-software,2026,204,144705,CA,California,22,https://salarydata.info/companies/siemens-industry-software
+The Mathworks,the-mathworks,2026,204,131082,MA,Massachusetts,13,https://salarydata.info/companies/the-mathworks
+American Express,american-express,2026,202,160758,AZ,Arizona,15,https://salarydata.info/companies/american-express
+Cigna-Evernorth Services,cigna-evernorth-services,2026,199,150611,TX,Texas,13,https://salarydata.info/companies/cigna-evernorth-services
+Asml,asml,2026,197,130832,CT,Connecticut,14,https://salarydata.info/companies/asml
+First Citizens Bank And Trust,first-citizens-bank-and-trust,2026,196,148878,AZ,Arizona,18,https://salarydata.info/companies/first-citizens-bank-and-trust
+Comcast Cable Communications,comcast-cable-communications,2026,194,132506,PA,Pennsylvania,15,https://salarydata.info/companies/comcast-cable-communications
+Charles Schwab,charles-schwab,2026,193,159650,TX,Texas,15,https://salarydata.info/companies/charles-schwab
+Bank of America,bank-of-america,2026,188,163149,NC,North Carolina,8,https://salarydata.info/companies/bank-of-america
+Emory University,emory-university,2026,187,75027,GA,Georgia,42,https://salarydata.info/companies/emory-university
+Optum Services,optum-services,2026,185,129042,TX,Texas,15,https://salarydata.info/companies/optum-services
+Applied Materials,applied-materials,2026,183,155251,CA,California,27,https://salarydata.info/companies/applied-materials
+University Of Florida,university-of-florida,2026,183,90000,FL,Florida,55,https://salarydata.info/companies/university-of-florida
+V-Soft Consulting Group,v-soft-consulting-group,2026,180,103000,TX,Texas,14,https://salarydata.info/companies/v-soft-consulting-group
+Federal Express,federal-express,2026,179,134192,TN,Tennessee,15,https://salarydata.info/companies/federal-express
+Databricks,databricks,2026,177,167024,CA,California,13,https://salarydata.info/companies/databricks
+Eli Lilly And,eli-lilly-and,2026,174,145697,IN,Indiana,26,https://salarydata.info/companies/eli-lilly-and
+Harvard University,harvard-university,2026,172,80000,MA,Massachusetts,40,https://salarydata.info/companies/harvard-university
+Workday,workday,2026,172,156500,CA,California,17,https://salarydata.info/companies/workday
+St Jude Children'S Research Hospital,st-jude-children-s-research-hospital,2026,171,86320,TN,Tennessee,25,https://salarydata.info/companies/st-jude-children-s-research-hospital
+Msr Technology Group,msr-technology-group,2026,170,112962,TX,Texas,9,https://salarydata.info/companies/msr-technology-group
+American Airlines,american-airlines,2026,167,112923,TX,Texas,10,https://salarydata.info/companies/american-airlines
+Bloomberg,bloomberg,2026,167,160805,NY,New York,20,https://salarydata.info/companies/bloomberg
+Yale University,yale-university,2026,167,76000,CT,Connecticut,32,https://salarydata.info/companies/yale-university
+SAP America,sap-america,2026,166,163419,PA,Pennsylvania,13,https://salarydata.info/companies/sap-america
+Innova Solutions,innova-solutions,2026,165,118706,TX,Texas,10,https://salarydata.info/companies/innova-solutions
+The University Of Iowa,the-university-of-iowa,2026,164,81200,IA,Iowa,55,https://salarydata.info/companies/the-university-of-iowa
+DocuSign,docusign,2026,163,200907,CA,California,8,https://salarydata.info/companies/docusign
+Lowe'S Companies,lowe-s-companies,2026,163,133536,NC,North Carolina,6,https://salarydata.info/companies/lowe-s-companies
+Ut Southwestern Medical Center,ut-southwestern-medical-center,2026,163,73000,TX,Texas,23,https://salarydata.info/companies/ut-southwestern-medical-center
+Washington University,washington-university,2026,163,67824,MO,Missouri,26,https://salarydata.info/companies/washington-university
+Adp Technology Services,adp-technology-services,2026,162,128206,NJ,New Jersey,10,https://salarydata.info/companies/adp-technology-services
+University Of Wisconsin System,university-of-wisconsin-system,2026,160,76187,WI,Wisconsin,50,https://salarydata.info/companies/university-of-wisconsin-system
+Insight Global,insight-global,2026,159,128710,TX,Texas,20,https://salarydata.info/companies/insight-global
+Netflix,netflix,2026,158,264514,CA,California,16,https://salarydata.info/companies/netflix
+Exlservice Com,exlservice-com,2026,155,121007,NJ,New Jersey,13,https://salarydata.info/companies/exlservice-com
+Northwestern University,northwestern-university,2026,154,70000,IL,Illinois,33,https://salarydata.info/companies/northwestern-university
+Persistent Systems,persistent-systems,2026,152,131904,CA,California,13,https://salarydata.info/companies/persistent-systems
+Synechron,synechron,2026,152,122840,NC,North Carolina,12,https://salarydata.info/companies/synechron
+DoorDash,doordash,2026,151,179088,CA,California,20,https://salarydata.info/companies/doordash
+The Leland Stanford Jr University,the-leland-stanford-jr-university,2026,151,93150,CA,California,40,https://salarydata.info/companies/the-leland-stanford-jr-university
+Columbia University,columbia-university,2026,150,81713,NY,New York,43,https://salarydata.info/companies/columbia-university
+Medline Industries,medline-industries,2026,150,139646,IL,Illinois,15,https://salarydata.info/companies/medline-industries
+Humana,humana,2026,149,140754,KY,Kentucky,11,https://salarydata.info/companies/humana
+The Ohio State University,the-ohio-state-university,2026,149,81120,OH,Ohio,54,https://salarydata.info/companies/the-ohio-state-university
+Ubs Business Solutions,ubs-business-solutions,2026,149,148500,NJ,New Jersey,19,https://salarydata.info/companies/ubs-business-solutions
+Zoom Communications,zoom-communications,2026,149,178620,CA,California,17,https://salarydata.info/companies/zoom-communications
+Fiserv Solutions,fiserv-solutions,2026,148,130707,NJ,New Jersey,13,https://salarydata.info/companies/fiserv-solutions
+Purdue University,purdue-university,2026,148,88360,IN,Indiana,51,https://salarydata.info/companies/purdue-university
+Blackrock Financial Management,blackrock-financial-management,2026,146,152800,NY,New York,19,https://salarydata.info/companies/blackrock-financial-management
+University Of California San Diego,university-of-california-san-diego,2026,146,82565,CA,California,40,https://salarydata.info/companies/university-of-california-san-diego
+The University Of Chicago,the-university-of-chicago,2026,145,79560,IL,Illinois,47,https://salarydata.info/companies/the-university-of-chicago
+Palantir Technologies,palantir-technologies,2026,144,145000,NY,New York,7,https://salarydata.info/companies/palantir-technologies
+Zoox,zoox,2026,143,182728,CA,California,19,https://salarydata.info/companies/zoox
+Texas A&M University,texas-a-m-university,2026,142,76072,TX,Texas,49,https://salarydata.info/companies/texas-a-m-university
+Caremark,caremark,2026,141,143342,TX,Texas,10,https://salarydata.info/companies/caremark
+Hp,hp,2026,140,131632,TX,Texas,24,https://salarydata.info/companies/hp
+Michigan State University,michigan-state-university,2026,140,83342,MI,Michigan,54,https://salarydata.info/companies/michigan-state-university
+Snap,snap,2026,140,179994,CA,California,12,https://salarydata.info/companies/snap
+Mastercard,mastercard,2026,138,138000,MO,Missouri,13,https://salarydata.info/companies/mastercard
+Atlassian,atlassian,2026,137,200000,CA,California,15,https://salarydata.info/companies/atlassian
+Citiustech,citiustech,2026,137,109300,TN,Tennessee,12,https://salarydata.info/companies/citiustech
+Ntt Data Americas,ntt-data-americas,2026,137,125528,TX,Texas,9,https://salarydata.info/companies/ntt-data-americas
+OpenAI,openai-opco,2026,137,283200,CA,California,22,https://salarydata.info/companies/openai-opco
+Coforge,coforge,2026,136,112424,TX,Texas,9,https://salarydata.info/companies/coforge
+Icahn School Of Medicine At Mount Sinai,icahn-school-of-medicine-at-mount-sinai,2026,134,96425,NY,New York,27,https://salarydata.info/companies/icahn-school-of-medicine-at-mount-sinai
+The University Of Texas At Austin,the-university-of-texas-at-austin,2026,134,88400,TX,Texas,45,https://salarydata.info/companies/the-university-of-texas-at-austin
+Amgen,amgen,2026,133,141007,CA,California,32,https://salarydata.info/companies/amgen
+Globallogic,globallogic,2026,133,114462,TX,Texas,7,https://salarydata.info/companies/globallogic
+University Of Pittsburgh,university-of-pittsburgh,2026,133,67983,PA,Pennsylvania,35,https://salarydata.info/companies/university-of-pittsburgh
+Ut-Battelle (Oak Ridge National Laboratory),ut-battelle-oak-ridge-national-laboratory,2026,132,122689,TN,Tennessee,26,https://salarydata.info/companies/ut-battelle-oak-ridge-national-laboratory
+Home Depot Management,home-depot-management,2026,130,150000,GA,Georgia,9,https://salarydata.info/companies/home-depot-management
+University Of Minnesota,university-of-minnesota,2026,130,72043,MN,Minnesota,48,https://salarydata.info/companies/university-of-minnesota
+Cadence Design Systems,cadence-design-systems,2026,129,153493,CA,California,15,https://salarydata.info/companies/cadence-design-systems
+Truist Bank,truist-bank,2026,129,136000,NC,North Carolina,13,https://salarydata.info/companies/truist-bank
+Cvs Pharmacy,cvs-pharmacy,2026,126,153566,TX,Texas,8,https://salarydata.info/companies/cvs-pharmacy
+Htc Global Services,htc-global-services,2026,126,108534,IL,Illinois,7,https://salarydata.info/companies/htc-global-services
+Skilltune Technologies,skilltune-technologies,2026,126,95700,NJ,New Jersey,3,https://salarydata.info/companies/skilltune-technologies
+Artech,artech,2026,125,130374,TX,Texas,11,https://salarydata.info/companies/artech
+Savannah Chatham County Public School System,savannah-chatham-county-public-school-system,2026,124,64184,GA,Georgia,6,https://salarydata.info/companies/savannah-chatham-county-public-school-system
+Infineon Technologies Americas,infineon-technologies-americas,2026,121,156365,CA,California,20,https://salarydata.info/companies/infineon-technologies-americas
+Synopsys,synopsys,2026,120,145121,CA,California,20,https://salarydata.info/companies/synopsys
+State Street Bank And Trust,state-street-bank-and-trust,2026,119,137688,MA,Massachusetts,11,https://salarydata.info/companies/state-street-bank-and-trust
+Anthropic,anthropic-pbc,2026,117,187574,CA,California,20,https://salarydata.info/companies/anthropic-pbc
+Intellectt,intellectt,2026,117,108160,CA,California,16,https://salarydata.info/companies/intellectt
+Memorial Sloan Kettering Cancer Center,memorial-sloan-kettering-cancer-center,2026,117,88000,NY,New York,21,https://salarydata.info/companies/memorial-sloan-kettering-cancer-center
+The University Of Alabama At Birmingham,the-university-of-alabama-at-birmingham,2026,116,82954,AL,Alabama,23,https://salarydata.info/companies/the-university-of-alabama-at-birmingham
+J B Hunt Transport,j-b-hunt-transport,2026,115,125750,AR,Arkansas,5,https://salarydata.info/companies/j-b-hunt-transport
+Sk Hynix Nand Product Solutions,sk-hynix-nand-product-solutions,2026,115,147750,CA,California,20,https://salarydata.info/companies/sk-hynix-nand-product-solutions
+University Of Illinois,university-of-illinois,2026,115,85509,IL,Illinois,52,https://salarydata.info/companies/university-of-illinois
+Waymo,waymo,2026,115,210000,CA,California,16,https://salarydata.info/companies/waymo
+Lucid,lucid,2026,113,150654,CA,California,18,https://salarydata.info/companies/lucid
+Arizona State University,arizona-state-university,2026,111,75000,AZ,Arizona,50,https://salarydata.info/companies/arizona-state-university
+Micron Technology,micron-technology,2026,111,136921,ID,Idaho,24,https://salarydata.info/companies/micron-technology
+Corporate Solutions General,corporate-solutions-general,2026,110,91894,TX,Texas,11,https://salarydata.info/companies/corporate-solutions-general
+Db Global Technology,db-global-technology,2026,110,135000,NC,North Carolina,6,https://salarydata.info/companies/db-global-technology
+Nokia Of America,nokia-of-america,2026,110,152063,CA,California,19,https://salarydata.info/companies/nokia-of-america
+Caterpillar,caterpillar,2026,108,111675,IL,Illinois,12,https://salarydata.info/companies/caterpillar
+Dallas Independent School District,dallas-independent-school-district,2026,108,71512,TX,Texas,8,https://salarydata.info/companies/dallas-independent-school-district
+Duke University,duke-university,2026,108,77854,NC,North Carolina,30,https://salarydata.info/companies/duke-university
+The University Of Texas M D Anderson Cancer Center,the-university-of-texas-m-d-anderson-cancer-center,2026,108,76400,TX,Texas,9,https://salarydata.info/companies/the-university-of-texas-m-d-anderson-cancer-center
+Aetna Resources,aetna-resources,2026,107,146523,CT,Connecticut,10,https://salarydata.info/companies/aetna-resources
+General Hospital,general-hospital,2026,107,75000,MA,Massachusetts,19,https://salarydata.info/companies/general-hospital
+ZS Associates,zs-associates,2026,107,164000,CA,California,6,https://salarydata.info/companies/zs-associates
+Texas Instruments,texas-instruments,2026,106,136712,TX,Texas,11,https://salarydata.info/companies/texas-instruments
+University Of California Davis,university-of-california-davis,2026,106,86506,CA,California,43,https://salarydata.info/companies/university-of-california-davis
+The Curators Of The University Of Missouri,the-curators-of-the-university-of-missouri,2026,105,70000,MO,Missouri,46,https://salarydata.info/companies/the-curators-of-the-university-of-missouri
+University Of Maryland College Park,university-of-maryland-college-park,2026,105,85374,MD,Maryland,43,https://salarydata.info/companies/university-of-maryland-college-park
+Massachusetts Institute Of Technology,massachusetts-institute-of-technology,2026,103,80600,MA,Massachusetts,37,https://salarydata.info/companies/massachusetts-institute-of-technology
+The University Of Virginia,the-university-of-virginia,2026,103,74000,VA,Virginia,45,https://salarydata.info/companies/the-university-of-virginia
+The Trustees Of Princeton University,the-trustees-of-princeton-university,2026,102,80986,NJ,New Jersey,34,https://salarydata.info/companies/the-trustees-of-princeton-university
+Dana-Farber Cancer Institute,dana-farber-cancer-institute,2026,101,80000,MA,Massachusetts,16,https://salarydata.info/companies/dana-farber-cancer-institute
+Open Avenues Foundation,open-avenues-foundation,2026,101,99195,NY,New York,20,https://salarydata.info/companies/open-avenues-foundation
+The Pennsylvania State University,the-pennsylvania-state-university,2026,101,79452,PA,Pennsylvania,34,https://salarydata.info/companies/the-pennsylvania-state-university
+National Institutes Of Health Hhs,national-institutes-of-health-hhs,2026,100,108467,MD,Maryland,6,https://salarydata.info/companies/national-institutes-of-health-hhs
+Populus Group,populus-group,2026,100,128960,CA,California,18,https://salarydata.info/companies/populus-group
+University Of California Berkeley,university-of-california-berkeley,2026,100,89000,CA,California,44,https://salarydata.info/companies/university-of-california-berkeley
+Keysight Technologies,keysight-technologies,2026,99,146744,CA,California,19,https://salarydata.info/companies/keysight-technologies
+Quadrant Technologies,quadrant-technologies,2026,99,115170,WA,Washington,4,https://salarydata.info/companies/quadrant-technologies
+System Soft Technologies,system-soft-technologies,2026,99,105000,TX,Texas,8,https://salarydata.info/companies/system-soft-technologies
+Virginia Polytechnic Institute & State University,virginia-polytechnic-institute-state-university,2026,99,80000,VA,Virginia,49,https://salarydata.info/companies/virginia-polytechnic-institute-state-university
+Intuitive Surgical Operations,intuitive-surgical-operations,2026,98,159666,CA,California,23,https://salarydata.info/companies/intuitive-surgical-operations
+Medtronic,medtronic,2026,98,124467,MN,Minnesota,22,https://salarydata.info/companies/medtronic
+Yahoo Holdings,yahoo-holdings,2026,98,159424,CA,California,14,https://salarydata.info/companies/yahoo-holdings
+Genpact,genpact,2026,97,133080,GA,Georgia,17,https://salarydata.info/companies/genpact
+University Of California Los Angeles,university-of-california-los-angeles,2026,97,112600,CA,California,45,https://salarydata.info/companies/university-of-california-los-angeles
+Indeed,indeed,2026,96,157354,WA,Washington,8,https://salarydata.info/companies/indeed
+Intraedge,intraedge,2026,96,111072,AZ,Arizona,5,https://salarydata.info/companies/intraedge
+Autodesk,autodesk,2026,95,169145,CA,California,17,https://salarydata.info/companies/autodesk
+Concentrix Cvg Customer Management Group,concentrix-cvg-customer-management-group,2026,95,118165,NE,Nebraska,7,https://salarydata.info/companies/concentrix-cvg-customer-management-group
+Samsung Semiconductor,samsung-semiconductor,2026,95,165422,CA,California,14,https://salarydata.info/companies/samsung-semiconductor
+Equifax,equifax,2026,94,129376,GA,Georgia,10,https://salarydata.info/companies/equifax
+Moody'S Analytics,moody-s-analytics,2026,94,147307,CA,California,13,https://salarydata.info/companies/moody-s-analytics
+Slk America,slk-america,2026,94,96732,OH,Ohio,7,https://salarydata.info/companies/slk-america
+Western Digital Technologies,western-digital-technologies,2026,94,146758,CA,California,15,https://salarydata.info/companies/western-digital-technologies
+University Of Utah,university-of-utah,2026,93,94494,UT,Utah,37,https://salarydata.info/companies/university-of-utah
+Battelle Memorial Institute,battelle-memorial-institute,2026,92,114287,WA,Washington,23,https://salarydata.info/companies/battelle-memorial-institute
+Roblox,roblox,2026,92,262710,CA,California,10,https://salarydata.info/companies/roblox
+Sony Interactive Entertainment,sony-interactive-entertainment,2026,92,163700,CA,California,20,https://salarydata.info/companies/sony-interactive-entertainment
+Social Finance,social-finance,2026,91,205000,WA,Washington,15,https://salarydata.info/companies/social-finance
+University Of Washington,university-of-washington,2026,91,96000,WA,Washington,32,https://salarydata.info/companies/university-of-washington
+Photon Infotech,photon-infotech,2026,90,113000,TX,Texas,8,https://salarydata.info/companies/photon-infotech
+Sandisk Technologies,sandisk-technologies,2026,90,152167,CA,California,14,https://salarydata.info/companies/sandisk-technologies
+Weill Cornell Medical College,weill-cornell-medical-college,2026,90,83113,NY,New York,16,https://salarydata.info/companies/weill-cornell-medical-college
+Fca,fca,2026,89,138486,MI,Michigan,18,https://salarydata.info/companies/fca
+Itek Info,itek-info,2026,89,113000,TX,Texas,3,https://salarydata.info/companies/itek-info
+Mastech Digital Technologies,mastech-digital-technologies,2026,89,115336,TX,Texas,6,https://salarydata.info/companies/mastech-digital-technologies
+Abbvie,abbvie,2026,88,155600,IL,Illinois,24,https://salarydata.info/companies/abbvie
+Georgia Institute Of Technology,georgia-institute-of-technology,2026,88,90000,GA,Georgia,39,https://salarydata.info/companies/georgia-institute-of-technology
+Cincinnati Children'S Hospital Medical Center,cincinnati-children-s-hospital-medical-center,2026,87,72800,OH,Ohio,22,https://salarydata.info/companies/cincinnati-children-s-hospital-medical-center
+Indiana University,indiana-university,2026,87,82997,IN,Indiana,31,https://salarydata.info/companies/indiana-university
+Majestic It Services,majestic-it-services,2026,87,89960,TX,Texas,8,https://salarydata.info/companies/majestic-it-services
+University Of Colorado,university-of-colorado,2026,87,88639,CO,Colorado,42,https://salarydata.info/companies/university-of-colorado
+Brillio,brillio,2026,86,130297,TX,Texas,9,https://salarydata.info/companies/brillio
+Erp Analysts,erp-analysts,2026,86,118894,OH,Ohio,7,https://salarydata.info/companies/erp-analysts
+Northwell Health,northwell-health,2026,86,127391,NY,New York,24,https://salarydata.info/companies/northwell-health
+Robinhood Markets,robinhood-markets,2026,86,182000,CA,California,18,https://salarydata.info/companies/robinhood-markets
+Sapphire Software Solutions,sapphire-software-solutions,2026,86,105905,TX,Texas,10,https://salarydata.info/companies/sapphire-software-solutions
+The University Of Southern California,the-university-of-southern-california,2026,86,79550,CA,California,39,https://salarydata.info/companies/the-university-of-southern-california
+Kla,kla,2026,85,155251,CA,California,20,https://salarydata.info/companies/kla
+Nyu Grossman School Of Medicine,nyu-grossman-school-of-medicine,2026,85,87641,NY,New York,18,https://salarydata.info/companies/nyu-grossman-school-of-medicine
+Mpg Operations,mpg-operations,2026,84,118695,NY,New York,12,https://salarydata.info/companies/mpg-operations
+Nxp,nxp,2026,84,134506,TX,Texas,14,https://salarydata.info/companies/nxp
+Cornell University,cornell-university,2026,83,80000,NY,New York,37,https://salarydata.info/companies/cornell-university
+Genentech,genentech,2026,83,142147,CA,California,22,https://salarydata.info/companies/genentech
+Gilead Sciences,gilead-sciences,2026,83,159360,CA,California,22,https://salarydata.info/companies/gilead-sciences
+Nutanix,nutanix,2026,83,186142,CA,California,9,https://salarydata.info/companies/nutanix
+Upmc Medical Education,upmc-medical-education,2026,83,76017,PA,Pennsylvania,13,https://salarydata.info/companies/upmc-medical-education
+Brigham And Women'S Hospital,brigham-and-women-s-hospital,2026,82,78154,MA,Massachusetts,13,https://salarydata.info/companies/brigham-and-women-s-hospital
+Cbre,cbre,2026,82,115939,TX,Texas,17,https://salarydata.info/companies/cbre
+KPMG,kpmg,2026,82,163350,CA,California,18,https://salarydata.info/companies/kpmg
+Milwaukee Board Of School Directors,milwaukee-board-of-school-directors,2026,82,54386,WI,Wisconsin,7,https://salarydata.info/companies/milwaukee-board-of-school-directors
+Samsung Austin Semiconductor,samsung-austin-semiconductor,2026,82,120348,TX,Texas,14,https://salarydata.info/companies/samsung-austin-semiconductor
+Stripe,stripe,2026,82,179899,CA,California,20,https://salarydata.info/companies/stripe
+Tek Leaders,tek-leaders,2026,82,92000,TX,Texas,8,https://salarydata.info/companies/tek-leaders
+Best Buy,best-buy,2026,81,153830,MN,Minnesota,12,https://salarydata.info/companies/best-buy
+Marvell Semiconductor,marvell-semiconductor,2026,81,157000,CA,California,14,https://salarydata.info/companies/marvell-semiconductor
+Montefiore Medical Center,montefiore-medical-center,2026,81,109956,NY,New York,22,https://salarydata.info/companies/montefiore-medical-center
+Chewy,chewy,2026,80,164028,WA,Washington,10,https://salarydata.info/companies/chewy
+Cvs Rx Services,cvs-rx-services,2026,80,141440,NY,New York,2,https://salarydata.info/companies/cvs-rx-services
+Children'S Hospital,children-s-hospital,2026,79,82267,MA,Massachusetts,18,https://salarydata.info/companies/children-s-hospital
+The Vanguard Group,the-vanguard-group,2026,79,150346,PA,Pennsylvania,9,https://salarydata.info/companies/the-vanguard-group
+Amdocs,amdocs,2026,78,133188,TX,Texas,11,https://salarydata.info/companies/amdocs
+Dfs Corporate Services,dfs-corporate-services,2026,78,108012,IL,Illinois,5,https://salarydata.info/companies/dfs-corporate-services
+Rutgers The State University Of New Jersey,rutgers-the-state-university-of-new-jersey,2026,78,85588,NJ,New Jersey,32,https://salarydata.info/companies/rutgers-the-state-university-of-new-jersey
+The Bank Of New York Mellon,the-bank-of-new-york-mellon,2026,78,163600,NY,New York,15,https://salarydata.info/companies/the-bank-of-new-york-mellon
+University Of Miami,university-of-miami,2026,78,104907,FL,Florida,30,https://salarydata.info/companies/university-of-miami
+Wsp,wsp,2026,78,114774,NC,North Carolina,18,https://salarydata.info/companies/wsp
+Akamai Technologies,akamai-technologies,2026,77,168335,MA,Massachusetts,9,https://salarydata.info/companies/akamai-technologies
+Cardinal Health,cardinal-health,2026,77,125091,OH,Ohio,10,https://salarydata.info/companies/cardinal-health
+Audible,audible,2026,76,158100,NJ,New Jersey,6,https://salarydata.info/companies/audible
+Avco Consulting,avco-consulting,2026,76,111582,TX,Texas,9,https://salarydata.info/companies/avco-consulting
+Baylor College Of Medicine,baylor-college-of-medicine,2026,76,69319,TX,Texas,12,https://salarydata.info/companies/baylor-college-of-medicine
+Digipulse Technologies,digipulse-technologies,2026,76,135000,TX,Texas,6,https://salarydata.info/companies/digipulse-technologies
+Indiana University Indianapolis,indiana-university-indianapolis,2026,76,78027,IN,Indiana,21,https://salarydata.info/companies/indiana-university-indianapolis
+Qubitz Tech Sysytems,qubitz-tech-sysytems,2026,76,101192,TX,Texas,1,https://salarydata.info/companies/qubitz-tech-sysytems
+West Virginia University,west-virginia-university,2026,76,100630,WV,West Virginia,17,https://salarydata.info/companies/west-virginia-university
+Western Union,western-union,2026,76,143762,CO,Colorado,14,https://salarydata.info/companies/western-union
+Board Of Regents Of The University Of Nebraska,board-of-regents-of-the-university-of-nebraska,2026,75,75000,NE,Nebraska,31,https://salarydata.info/companies/board-of-regents-of-the-university-of-nebraska
+Brown University,brown-university,2026,75,83259,RI,Rhode Island,43,https://salarydata.info/companies/brown-university
+Citizens Financial Group,citizens-financial-group,2026,75,137688,RI,Rhode Island,12,https://salarydata.info/companies/citizens-financial-group
+Dell,dell,2026,75,165328,TX,Texas,17,https://salarydata.info/companies/dell
+Fedex Freight,fedex-freight,2026,75,124300,TN,Tennessee,9,https://salarydata.info/companies/fedex-freight
+Fiori Technology Solutions,fiori-technology-solutions,2026,75,97000,TX,Texas,12,https://salarydata.info/companies/fiori-technology-solutions
+Safeway,safeway,2026,75,168100,CA,California,10,https://salarydata.info/companies/safeway
+Trustees Of Boston University,trustees-of-boston-university,2026,75,90000,MA,Massachusetts,30,https://salarydata.info/companies/trustees-of-boston-university
+Intercontinental Exchange Holdings,intercontinental-exchange-holdings,2026,74,127600,GA,Georgia,8,https://salarydata.info/companies/intercontinental-exchange-holdings
+Lawrence Berkeley National Laboratory,lawrence-berkeley-national-laboratory,2026,74,128170,CA,California,23,https://salarydata.info/companies/lawrence-berkeley-national-laboratory
+Target Enterprise,target-enterprise,2026,74,138840,MN,Minnesota,12,https://salarydata.info/companies/target-enterprise
+Vertex Pharmaceuticals,vertex-pharmaceuticals,2026,74,142817,MA,Massachusetts,21,https://salarydata.info/companies/vertex-pharmaceuticals
+Natsoft,natsoft,2026,73,131602,TX,Texas,4,https://salarydata.info/companies/natsoft
+Nike,nike,2026,73,169950,OR,Oregon,14,https://salarydata.info/companies/nike
+Xilinx,xilinx,2026,73,177653,CA,California,7,https://salarydata.info/companies/xilinx
+Beth Israel Deaconess Medical Center,beth-israel-deaconess-medical-center,2026,72,88717,MA,Massachusetts,16,https://salarydata.info/companies/beth-israel-deaconess-medical-center
+Collaborate Solutions,collaborate-solutions,2026,72,102877,TX,Texas,6,https://salarydata.info/companies/collaborate-solutions
+Relx,relx,2026,72,147053,NC,North Carolina,4,https://salarydata.info/companies/relx
+F5,f5,2026,71,195000,CA,California,11,https://salarydata.info/companies/f5
+Verizon Data Services,verizon-data-services,2026,71,159555,TX,Texas,6,https://salarydata.info/companies/verizon-data-services
+Analog Devices,analog-devices,2026,70,154114,MA,Massachusetts,14,https://salarydata.info/companies/analog-devices
+Cotiviti,cotiviti,2026,70,138903,WA,Washington,10,https://salarydata.info/companies/cotiviti
+Db Core,db-core,2026,70,133423,NY,New York,18,https://salarydata.info/companies/db-core
+Iqvia,iqvia,2026,70,148623,CA,California,15,https://salarydata.info/companies/iqvia
+Louisiana Children'S Medical Center,louisiana-children-s-medical-center,2026,70,68432,LA,Louisiana,1,https://salarydata.info/companies/louisiana-children-s-medical-center
+Genesis,genesis,2026,69,131602,NJ,New Jersey,6,https://salarydata.info/companies/genesis
+Kpit Technologies,kpit-technologies,2026,69,111304,MI,Michigan,8,https://salarydata.info/companies/kpit-technologies
+Atos Syntel,atos-syntel,2026,68,118851,WI,Wisconsin,9,https://salarydata.info/companies/atos-syntel
+Deutsche Bank Securities,deutsche-bank-securities,2026,68,172500,NY,New York,5,https://salarydata.info/companies/deutsche-bank-securities
+Honeywell International,honeywell-international,2026,68,163294,NC,North Carolina,21,https://salarydata.info/companies/honeywell-international
+Stv,stv,2026,68,88462,NY,New York,11,https://salarydata.info/companies/stv
+University Of Illinois Chicago,university-of-illinois-chicago,2026,68,93832,IL,Illinois,25,https://salarydata.info/companies/university-of-illinois-chicago
+Birlasoft,birlasoft,2026,67,101816,OH,Ohio,8,https://salarydata.info/companies/birlasoft
+Denken Solutions,denken-solutions,2026,67,118851,TX,Texas,12,https://salarydata.info/companies/denken-solutions
+Environmental Systems Research Institute,environmental-systems-research-institute,2026,67,131227,CA,California,6,https://salarydata.info/companies/environmental-systems-research-institute
+Howard Hughes Medical Institute,howard-hughes-medical-institute,2026,67,83513,VA,Virginia,5,https://salarydata.info/companies/howard-hughes-medical-institute
+Iowa State University Of Science And Technology,iowa-state-university-of-science-and-technology,2026,67,73004,IA,Iowa,32,https://salarydata.info/companies/iowa-state-university-of-science-and-technology
+Netapp,netapp,2026,67,161741,CA,California,9,https://salarydata.info/companies/netapp
+North Carolina State University,north-carolina-state-university,2026,67,74160,NC,North Carolina,39,https://salarydata.info/companies/north-carolina-state-university
+Perficient,perficient,2026,67,153830,TX,Texas,6,https://salarydata.info/companies/perficient
+Stier Solutions,stier-solutions,2026,67,105227,TX,Texas,9,https://salarydata.info/companies/stier-solutions
+Costco Wholesale,costco-wholesale,2026,66,150400,WA,Washington,5,https://salarydata.info/companies/costco-wholesale
+Fermi Forward Discovery Group,fermi-forward-discovery-group,2026,66,88795,IL,Illinois,11,https://salarydata.info/companies/fermi-forward-discovery-group
+Hubspot,hubspot,2026,66,171816,CA,California,8,https://salarydata.info/companies/hubspot
+Maplebear,maplebear,2026,66,197500,CA,California,13,https://salarydata.info/companies/maplebear
+Samsung Electronics America,samsung-electronics-america,2026,66,159000,TX,Texas,14,https://salarydata.info/companies/samsung-electronics-america
+Auburn University,auburn-university,2026,65,76814,AL,Alabama,34,https://salarydata.info/companies/auburn-university
+Dish Wireless,dish-wireless,2026,65,122866,CO,Colorado,8,https://salarydata.info/companies/dish-wireless
+Henry Ford Health System,henry-ford-health-system,2026,65,88029,MI,Michigan,17,https://salarydata.info/companies/henry-ford-health-system
+Pyramid Consulting,pyramid-consulting,2026,65,121867,TX,Texas,11,https://salarydata.info/companies/pyramid-consulting
+Richmond Children Center,richmond-children-center,2026,65,40664,NY,New York,4,https://salarydata.info/companies/richmond-children-center
+Rockwell Collins,rockwell-collins,2026,65,126672,IA,Iowa,6,https://salarydata.info/companies/rockwell-collins
+Aecom Technical Services,aecom-technical-services,2026,64,122160,CA,California,16,https://salarydata.info/companies/aecom-technical-services
+Deere,deere,2026,64,129555,IL,Illinois,6,https://salarydata.info/companies/deere
+Squad Software,squad-software,2026,64,110536,CA,California,12,https://salarydata.info/companies/squad-software
+United Services Automobile Association,united-services-automobile-association,2026,64,131050,TX,Texas,8,https://salarydata.info/companies/united-services-automobile-association
+University Of Rochester,university-of-rochester,2026,64,75000,NY,New York,25,https://salarydata.info/companies/university-of-rochester
+Airbnb,airbnb,2026,63,191000,CA,California,7,https://salarydata.info/companies/airbnb
+Bristol-Myers Squibb,bristol-myers-squibb,2026,63,160000,NJ,New Jersey,23,https://salarydata.info/companies/bristol-myers-squibb
+Experis,experis,2026,63,127837,TX,Texas,10,https://salarydata.info/companies/experis
+Fortinet,fortinet,2026,63,156853,CA,California,9,https://salarydata.info/companies/fortinet
+University Of Kentucky,university-of-kentucky,2026,63,100200,KY,Kentucky,28,https://salarydata.info/companies/university-of-kentucky
+University Of South Florida,university-of-south-florida,2026,63,81000,FL,Florida,29,https://salarydata.info/companies/university-of-south-florida
+Crusoe Energy Systems,crusoe-energy-systems,2026,62,220000,CA,California,15,https://salarydata.info/companies/crusoe-energy-systems
+Ingram Micro,ingram-micro,2026,62,145246,CA,California,12,https://salarydata.info/companies/ingram-micro
+Rivian And Volkswagen Group Technologies,rivian-and-volkswagen-group-technologies,2026,62,176773,CA,California,10,https://salarydata.info/companies/rivian-and-volkswagen-group-technologies
+Texas Tech University,texas-tech-university,2026,62,75244,TX,Texas,27,https://salarydata.info/companies/texas-tech-university
+Tiger Analytics,tiger-analytics,2026,62,165000,TX,Texas,1,https://salarydata.info/companies/tiger-analytics
+Broadcom,broadcom,2026,61,178131,CA,California,6,https://salarydata.info/companies/broadcom
+Lenovo (United States),lenovo-united-states,2026,61,108039,NC,North Carolina,15,https://salarydata.info/companies/lenovo-united-states
+Manhattan Associates,manhattan-associates,2026,61,132500,GA,Georgia,2,https://salarydata.info/companies/manhattan-associates
+Motorola Solutions,motorola-solutions,2026,61,130707,IL,Illinois,17,https://salarydata.info/companies/motorola-solutions
+Nordstrom,nordstrom,2026,61,174102,WA,Washington,10,https://salarydata.info/companies/nordstrom
+Sage It,sage-it,2026,61,112424,TX,Texas,4,https://salarydata.info/companies/sage-it
+Satin Solutions,satin-solutions,2026,61,98400,TX,Texas,4,https://salarydata.info/companies/satin-solutions
+Techpro Solutions,techpro-solutions,2026,61,90000,TX,Texas,10,https://salarydata.info/companies/techpro-solutions
+The University Of Arizona,the-university-of-arizona,2026,61,78979,AZ,Arizona,33,https://salarydata.info/companies/the-university-of-arizona
+Thermo Fisher Scientific,thermo-fisher-scientific,2026,61,121742,CA,California,21,https://salarydata.info/companies/thermo-fisher-scientific
+White & Case,white-case,2026,61,235000,NY,New York,9,https://salarydata.info/companies/white-case
+University Of Connecticut,university-of-connecticut,2026,60,76304,CT,Connecticut,35,https://salarydata.info/companies/university-of-connecticut
+University Of Maryland Baltimore,university-of-maryland-baltimore,2026,60,81616,MD,Maryland,16,https://salarydata.info/companies/university-of-maryland-baltimore
+Arup Laboratories,arup-laboratories,2026,59,74235,UT,Utah,2,https://salarydata.info/companies/arup-laboratories
+Carnegie Mellon University,carnegie-mellon-university,2026,59,83000,PA,Pennsylvania,27,https://salarydata.info/companies/carnegie-mellon-university
+Cedars-Sinai Medical Center,cedars-sinai-medical-center,2026,59,92359,CA,California,21,https://salarydata.info/companies/cedars-sinai-medical-center
+Coinbase,coinbase,2026,59,207100,CA,California,12,https://salarydata.info/companies/coinbase
+Kiewit Engineering Group,kiewit-engineering-group,2026,59,99795,KS,Kansas,12,https://salarydata.info/companies/kiewit-engineering-group
+Schrill Technologies,schrill-technologies,2026,59,101962,TX,Texas,8,https://salarydata.info/companies/schrill-technologies
+The Devereux Foundation,the-devereux-foundation,2026,59,41122,MA,Massachusetts,5,https://salarydata.info/companies/the-devereux-foundation
+University Of Arkansas For Medical Sciences,university-of-arkansas-for-medical-sciences,2026,59,68720,AR,Arkansas,18,https://salarydata.info/companies/university-of-arkansas-for-medical-sciences
+Adventist Health System/Sunbelt,adventist-health-system-sunbelt,2026,58,74599,FL,Florida,12,https://salarydata.info/companies/adventist-health-system-sunbelt
+Artifint Technologies,artifint-technologies,2026,58,83637,VA,Virginia,7,https://salarydata.info/companies/artifint-technologies
+Centene Management,centene-management,2026,58,139217,MO,Missouri,9,https://salarydata.info/companies/centene-management
+Elite It Technologies,elite-it-technologies,2026,58,110078,TX,Texas,8,https://salarydata.info/companies/elite-it-technologies
+Embry-Riddle Aeronautical University,embry-riddle-aeronautical-university,2026,58,65354,FL,Florida,6,https://salarydata.info/companies/embry-riddle-aeronautical-university
+Federal Home Loan Mortgage,federal-home-loan-mortgage,2026,58,130050,VA,Virginia,10,https://salarydata.info/companies/federal-home-loan-mortgage
+Gft Infrastructure,gft-infrastructure,2026,58,74256,TX,Texas,10,https://salarydata.info/companies/gft-infrastructure
+Starbucks Coffee,starbucks-coffee,2026,58,170324,WA,Washington,16,https://salarydata.info/companies/starbucks-coffee
+University Of Massachusetts Chan Medical School,university-of-massachusetts-chan-medical-school,2026,58,72030,MA,Massachusetts,10,https://salarydata.info/companies/university-of-massachusetts-chan-medical-school
+Axon Enterprise,axon-enterprise,2026,57,161000,WA,Washington,11,https://salarydata.info/companies/axon-enterprise
+Burns & Mcdonnell Engineering,burns-mcdonnell-engineering,2026,57,126595,TX,Texas,8,https://salarydata.info/companies/burns-mcdonnell-engineering
+Citadel Securities Americas Services,citadel-securities-americas-services,2026,57,225000,FL,Florida,5,https://salarydata.info/companies/citadel-securities-americas-services
+Cloud Social Technologies,cloud-social-technologies,2026,57,87651,IL,Illinois,6,https://salarydata.info/companies/cloud-social-technologies
+Health Care Service,health-care-service,2026,57,134971,TX,Texas,11,https://salarydata.info/companies/health-care-service
+Miracle Software Systems,miracle-software-systems,2026,57,110000,MI,Michigan,2,https://salarydata.info/companies/miracle-software-systems
+Ochsner Clinic Foundation,ochsner-clinic-foundation,2026,57,238500,LA,Louisiana,15,https://salarydata.info/companies/ochsner-clinic-foundation
+The Children'S Hospital Of Philadelphia,the-children-s-hospital-of-philadelphia,2026,57,74672,PA,Pennsylvania,22,https://salarydata.info/companies/the-children-s-hospital-of-philadelphia
+Zensar Technologies,zensar-technologies,2026,57,120000,GA,Georgia,7,https://salarydata.info/companies/zensar-technologies
+Arista Networks,arista-networks,2026,56,148496,CA,California,12,https://salarydata.info/companies/arista-networks
+Artificial Intelligence,artificial-intelligence,2026,56,82472,TX,Texas,9,https://salarydata.info/companies/artificial-intelligence
+Cloud Analytics Technologies,cloud-analytics-technologies,2026,56,90626,CA,California,7,https://salarydata.info/companies/cloud-analytics-technologies
+Greycell Labs,greycell-labs,2026,56,97760,NY,New York,5,https://salarydata.info/companies/greycell-labs
+Schlumberger Technology,schlumberger-technology,2026,56,125757,TX,Texas,19,https://salarydata.info/companies/schlumberger-technology
+University Of Oklahoma,university-of-oklahoma,2026,56,76908,OK,Oklahoma,27,https://salarydata.info/companies/university-of-oklahoma
+Zimmer,zimmer,2026,56,116237,IN,Indiana,15,https://salarydata.info/companies/zimmer
+Annapurna Labs (),annapurna-labs,2026,55,187741,CA,California,6,https://salarydata.info/companies/annapurna-labs
+Augmented Reality Technologies,augmented-reality-technologies,2026,55,85467,IL,Illinois,5,https://salarydata.info/companies/augmented-reality-technologies
+Block,block,2026,55,220000,CA,California,15,https://salarydata.info/companies/block
+Cybersource,cybersource,2026,55,150550,CA,California,7,https://salarydata.info/companies/cybersource
+Denver Public Schools District 1,denver-public-schools-district-1,2026,55,83819,CO,Colorado,6,https://salarydata.info/companies/denver-public-schools-district-1
+Dish Network,dish-network,2026,55,126818,CO,Colorado,10,https://salarydata.info/companies/dish-network
+Okta,okta,2026,55,173215,CA,California,10,https://salarydata.info/companies/okta
+Regents Of The University Of California At Riverside,regents-of-the-university-of-california-at-riverside,2026,55,87526,CA,California,17,https://salarydata.info/companies/regents-of-the-university-of-california-at-riverside
+The University Of Tennessee,the-university-of-tennessee,2026,55,81901,TN,Tennessee,30,https://salarydata.info/companies/the-university-of-tennessee
+Virtual Reality Technologies,virtual-reality-technologies,2026,55,87651,TX,Texas,12,https://salarydata.info/companies/virtual-reality-technologies
+Vmware,vmware,2026,55,186466,CA,California,7,https://salarydata.info/companies/vmware
+Case Western Reserve University,case-western-reserve-university,2026,54,69858,OH,Ohio,23,https://salarydata.info/companies/case-western-reserve-university
+Emc,emc,2026,54,178297,MA,Massachusetts,12,https://salarydata.info/companies/emc
+Gen Digital,gen-digital,2026,54,139888,AZ,Arizona,10,https://salarydata.info/companies/gen-digital
+Pure Storage,pure-storage,2026,54,200000,CA,California,13,https://salarydata.info/companies/pure-storage
+Zscaler,zscaler,2026,54,187600,CA,California,12,https://salarydata.info/companies/zscaler
+California Institute Of Technology,california-institute-of-technology,2026,53,80000,CA,California,30,https://salarydata.info/companies/california-institute-of-technology
+District Of Columbia Public Schools,district-of-columbia-public-schools,2026,53,65000,DC,District of Columbia,9,https://salarydata.info/companies/district-of-columbia-public-schools
+Insurance Services Office,insurance-services-office,2026,53,142800,NJ,New Jersey,12,https://salarydata.info/companies/insurance-services-office
+Merck Sharp & Dohme,merck-sharp-dohme,2026,53,131997,NJ,New Jersey,15,https://salarydata.info/companies/merck-sharp-dohme
+University Of New Mexico,university-of-new-mexico,2026,53,67881,NM,New Mexico,27,https://salarydata.info/companies/university-of-new-mexico
+Ai Technologies,ai-technologies,2026,52,84250,TX,Texas,9,https://salarydata.info/companies/ai-technologies
+Bain,bain,2026,52,212000,NY,New York,5,https://salarydata.info/companies/bain
+Bor Usga Obo Augusta University,bor-usga-obo-augusta-university,2026,52,68773,GA,Georgia,8,https://salarydata.info/companies/bor-usga-obo-augusta-university
+Georgetown University,georgetown-university,2026,52,80433,DC,District of Columbia,31,https://salarydata.info/companies/georgetown-university
+Pioneer Consulting Services,pioneer-consulting-services,2026,52,112923,TX,Texas,4,https://salarydata.info/companies/pioneer-consulting-services
+Presbyterian Healthcare Services,presbyterian-healthcare-services,2026,52,255000,NM,New Mexico,15,https://salarydata.info/companies/presbyterian-healthcare-services
+Artificial Intelligence Staffing,artificial-intelligence-staffing,2026,51,84053,TX,Texas,7,https://salarydata.info/companies/artificial-intelligence-staffing
+Barclays Capital,barclays-capital,2026,51,200000,NY,New York,10,https://salarydata.info/companies/barclays-capital
+Cleveland Clinic Foundation,cleveland-clinic-foundation,2026,51,85093,OH,Ohio,16,https://salarydata.info/companies/cleveland-clinic-foundation
+Colorado State University,colorado-state-university,2026,51,85925,CO,Colorado,26,https://salarydata.info/companies/colorado-state-university
+Machine Intelligence,machine-intelligence,2026,51,85467,IL,Illinois,8,https://salarydata.info/companies/machine-intelligence
+Medical College Of Wisconsin,medical-college-of-wisconsin,2026,51,81000,WI,Wisconsin,16,https://salarydata.info/companies/medical-college-of-wisconsin
+Navy Federal Credit Union,navy-federal-credit-union,2026,51,162505,VA,Virginia,7,https://salarydata.info/companies/navy-federal-credit-union
+Oregon Health & Science University,oregon-health-science-university,2026,51,94464,OR,Oregon,16,https://salarydata.info/companies/oregon-health-science-university
+Orpine,orpine,2026,51,109283,TX,Texas,9,https://salarydata.info/companies/orpine
+Rj Systems,rj-systems,2026,51,85925,TX,Texas,6,https://salarydata.info/companies/rj-systems
+Robotics Staffing,robotics-staffing,2026,51,85467,CA,California,6,https://salarydata.info/companies/robotics-staffing
+Rpa Technologies,rpa-technologies,2026,51,77979,TX,Texas,8,https://salarydata.info/companies/rpa-technologies
+Tanisha Systems,tanisha-systems,2026,51,98571,NJ,New Jersey,8,https://salarydata.info/companies/tanisha-systems
+Uchicago Argonne,uchicago-argonne,2026,51,90063,IL,Illinois,12,https://salarydata.info/companies/uchicago-argonne
+Ace American Insurance,ace-american-insurance,2026,50,153300,NJ,New Jersey,9,https://salarydata.info/companies/ace-american-insurance
+Conflux Systems,conflux-systems,2026,50,109283,TX,Texas,5,https://salarydata.info/companies/conflux-systems
+Cox Automotive Corporate Services,cox-automotive-corporate-services,2026,50,161886,GA,Georgia,5,https://salarydata.info/companies/cox-automotive-corporate-services
+Management Health Systems,management-health-systems,2026,50,58656,CA,California,3,https://salarydata.info/companies/management-health-systems
+New York University,new-york-university,2026,50,89869,NY,New York,30,https://salarydata.info/companies/new-york-university
+Ntt Data Services,ntt-data-services,2026,50,129022,TX,Texas,7,https://salarydata.info/companies/ntt-data-services
+The Florida State University,the-florida-state-university,2026,50,88256,FL,Florida,30,https://salarydata.info/companies/the-florida-state-university
+Valuemomentum,valuemomentum,2026,50,137500,PA,Pennsylvania,6,https://salarydata.info/companies/valuemomentum

@@ -1,0 +1,200 @@
+occupation_title,occupation_slug,soc_code,category,bls_year,p10_usd,p25_usd,median_usd,p75_usd,p90_usd,mean_usd,total_employed_us,salarydata_url,pdf_report_url
+Cardiologist,cardiologist,29-1212,Healthcare,2025,107190,274280,496010,610060,712130,454940,17290,https://salarydata.info/salary/cardiologist,
+Radiologist,radiologist,29-1224,Healthcare,2025,89010,216800,420860,506010,594410,381530,26770,https://salarydata.info/salary/radiologist,
+Surgeon,surgeon,29-1249,Healthcare,2025,80320,134850,414010,511420,655320,373930,25140,https://salarydata.info/salary/surgeon,
+Anesthesiologist,anesthesiologist,29-1211,Healthcare,2025,101460,207000,391490,490530,557130,360570,38760,https://salarydata.info/salary/anesthesiologist,
+Emergency Medicine Physician,emergency-medicine-physician,29-1214,Healthcare,2025,103610,184830,335550,418890,495910,317480,32880,https://salarydata.info/salary/emergency-medicine-physician,
+Obstetrician and Gynecologist,obstetrician-and-gynecologist,29-1218,Healthcare,2025,94680,179810,292910,369390,437300,279040,21260,https://salarydata.info/salary/obstetrician-and-gynecologist,
+Psychiatrist,psychiatrist,29-1223,Healthcare,2025,84060,154150,281870,362740,446520,269940,27980,https://salarydata.info/salary/psychiatrist,https://salarydata.info/reports/national/psychiatrist-salary-report.pdf
+Physician,physician,29-1229,Healthcare,2025,69170,102930,265930,378770,452360,262040,342720,https://salarydata.info/salary/physician,https://salarydata.info/reports/national/physician-salary-report.pdf
+Internal Medicine Physician,internal-medicine-physician,29-1216,Healthcare,2025,73570,124470,256560,374850,475430,267200,67150,https://salarydata.info/salary/internal-medicine-physician,https://salarydata.info/reports/national/internal-medicine-physician-salary-report.pdf
+Family Medicine Physician,family-medicine-physician,29-1215,Healthcare,2025,76830,162420,244180,334270,428550,255820,107510,https://salarydata.info/salary/family-medicine-physician,https://salarydata.info/reports/national/family-medicine-physician-salary-report.pdf
+Nurse Anesthetist,nurse-anesthetist,29-1151,Healthcare,2025,155250,206730,236590,294350,339500,248320,51840,https://salarydata.info/salary/nurse-anesthetist,https://salarydata.info/reports/national/nurse-anesthetist-salary-report.pdf
+Airline Pilot,airline-pilot,53-2011,Transportation,2025,106710,182280,232140,384440,463830,288650,103560,https://salarydata.info/salary/airline-pilot,
+Chief Executive Officer,chief-executive,11-1011,Management,2025,75700,129540,213990,356200,507730,269630,204350,https://salarydata.info/salary/chief-executive,https://salarydata.info/reports/national/chief-executive-salary-report.pdf
+Pediatrician,pediatrician,29-1221,Healthcare,2025,91470,138290,210040,273700,338500,212110,39390,https://salarydata.info/salary/pediatrician,https://salarydata.info/reports/national/pediatrician-salary-report.pdf
+Computer and Information Systems Manager,computer-and-information-systems-manager,11-3021,Technology,2025,107550,138060,175140,220730,297510,192160,670570,https://salarydata.info/salary/computer-and-information-systems-manager,https://salarydata.info/reports/national/computer-and-information-systems-manager-salary-report.pdf
+Physicist,physicist,19-2012,Science,2025,82110,111720,172250,222760,274110,171180,20430,https://salarydata.info/salary/physicist,
+Engineering Manager,engineering-manager,11-9041,Engineering,2025,120810,139360,171270,212500,262760,181540,220260,https://salarydata.info/salary/engineering-manager,https://salarydata.info/reports/national/engineering-manager-salary-report.pdf
+Dentist,dentist,29-1021,Healthcare,2025,86250,125710,170950,224040,319630,191350,124390,https://salarydata.info/salary/dentist,https://salarydata.info/reports/national/dentist-salary-report.pdf
+Marketing Manager,marketing-manager,11-2021,Management,2025,90260,123020,166790,216410,293610,177770,395240,https://salarydata.info/salary/marketing-manager,https://salarydata.info/reports/national/marketing-manager-salary-report.pdf
+Financial Manager,financial-manager,11-3031,Finance,2025,94310,125490,166570,219980,323270,186910,841710,https://salarydata.info/salary/financial-manager,https://salarydata.info/reports/national/financial-manager-salary-report.pdf
+Computer Hardware Engineer,computer-hardware-engineer,17-2061,Technology,2025,92940,126090,161740,202990,225330,162670,76660,https://salarydata.info/salary/computer-hardware-engineer,https://salarydata.info/reports/national/computer-hardware-engineer-salary-report.pdf
+Podiatrist,podiatrist,29-1081,Healthcare,2025,66010,103730,160300,225910,309670,175480,9680,https://salarydata.info/salary/podiatrist,
+Lawyer,lawyer,23-1011,Legal,2025,78360,102990,159670,221370,351600,185840,754500,https://salarydata.info/salary/lawyer,https://salarydata.info/reports/national/lawyer-salary-report.pdf
+Human Resources Manager,human-resources-manager,11-3121,Management,2025,88200,111110,149280,199290,267810,164230,220660,https://salarydata.info/salary/human-resources-manager,https://salarydata.info/reports/national/human-resources-manager-salary-report.pdf
+Sales Manager,sales-manager,11-2022,Management,2025,73170,100360,148270,207340,290540,164350,637080,https://salarydata.info/salary/sales-manager,https://salarydata.info/reports/national/sales-manager-salary-report.pdf
+Air Traffic Controller,air-traffic-controller,53-2021,Transportation,2025,78420,104520,148080,190570,215610,146490,22510,https://salarydata.info/salary/air-traffic-controller,
+Purchasing Manager,purchasing-manager,11-3061,Management,2025,92490,115550,148080,182270,223280,156360,84320,https://salarydata.info/salary/purchasing-manager,
+Public Relations Manager,public-relations-manager,11-2032,Management,2025,82410,106580,146910,204520,284990,164760,74850,https://salarydata.info/salary/public-relations-manager,
+Petroleum Engineer,petroleum-engineer,17-2171,Engineering,2025,81440,106270,144910,197920,253200,157150,18060,https://salarydata.info/salary/petroleum-engineer,
+Pharmacist,pharmacist,29-1051,Healthcare,2025,99290,129380,140910,161840,174230,140920,321970,https://salarydata.info/salary/pharmacist,https://salarydata.info/reports/national/pharmacist-salary-report.pdf
+Computer and Information Research Scientist,computer-and-information-research-scientist,15-1221,Technology,2025,82200,103570,140300,188700,230630,153930,37200,https://salarydata.info/salary/computer-and-information-research-scientist,https://salarydata.info/reports/national/computer-and-information-research-scientist-salary-report.pdf
+Database Administrator,database-administrator,15-1243,Technology,2025,86240,109370,139500,169290,204000,144440,67140,https://salarydata.info/salary/database-administrator,https://salarydata.info/reports/national/database-administrator-salary-report.pdf
+Optometrist,optometrist,29-1041,Healthcare,2025,74870,109400,136570,165120,202180,141550,42790,https://salarydata.info/salary/optometrist,https://salarydata.info/reports/national/optometrist-salary-report.pdf
+Software Developer,software-developer,15-1252,Technology,2025,82460,105210,135980,171980,214670,148100,1687890,https://salarydata.info/salary/software-developer,https://salarydata.info/reports/national/software-developer-salary-report.pdf
+Physician Assistant,physician-assistant,29-1071,Healthcare,2025,99380,120670,135880,163980,190280,141280,162150,https://salarydata.info/salary/physician-assistant,https://salarydata.info/reports/national/physician-assistant-salary-report.pdf
+Aerospace Engineer,aerospace-engineer,17-2011,Engineering,2025,86700,106110,134960,169690,205890,142060,67710,https://salarydata.info/salary/aerospace-engineer,https://salarydata.info/reports/national/aerospace-engineer-salary-report.pdf
+Computer Network Architect,computer-network-architect,15-1241,Technology,2025,79900,104620,134050,168200,202680,139580,179740,https://salarydata.info/salary/computer-network-architect,https://salarydata.info/reports/national/computer-network-architect-salary-report.pdf
+Nurse Midwife,nurse-midwife,29-1161,Healthcare,2025,93620,116510,134040,157400,188320,136980,7920,https://salarydata.info/salary/nurse-midwife,
+Nuclear Engineer,nuclear-engineer,17-2161,Engineering,2025,92960,108690,133970,163630,196290,140420,15280,https://salarydata.info/salary/nuclear-engineer,
+Training and Development Manager,training-and-development-manager,11-3131,Management,2025,79550,101850,133000,176870,233600,148370,48050,https://salarydata.info/salary/training-and-development-manager,
+Nurse Practitioner,nurse-practitioner,29-1171,Healthcare,2025,101340,117990,132300,156700,174420,137300,323040,https://salarydata.info/salary/nurse-practitioner,https://salarydata.info/reports/national/nurse-practitioner-salary-report.pdf
+Veterinarian,veterinarian,29-1131,Healthcare,2025,73920,101460,130100,166120,215700,142680,83900,https://salarydata.info/salary/veterinarian,https://salarydata.info/reports/national/veterinarian-salary-report.pdf
+Actuary,actuary,15-2011,Finance,2025,78570,97680,130000,170650,215100,141480,26670,https://salarydata.info/salary/actuary,https://salarydata.info/reports/national/actuary-salary-report.pdf
+Information Security Analyst,information-security-analyst,15-1212,Technology,2025,75090,97810,129180,163500,199850,132510,190650,https://salarydata.info/salary/information-security-analyst,https://salarydata.info/reports/national/information-security-analyst-salary-report.pdf
+Biochemist and Biophysicist,biochemist-and-biophysicist,19-1021,Science,2025,74290,95000,127410,163460,201110,129840,33830,https://salarydata.info/salary/biochemist-and-biophysicist,
+Industrial Production Manager,industrial-production-manager,11-3051,Management,2025,78000,98160,126060,161880,205520,134170,246250,https://salarydata.info/salary/industrial-production-manager,
+Chemical Engineer,chemical-engineer,17-2041,Engineering,2025,79420,97820,125040,157190,182880,129980,21070,https://salarydata.info/salary/chemical-engineer,https://salarydata.info/reports/national/chemical-engineer-salary-report.pdf
+Economist,economist,19-3011,Finance,2025,67360,89330,124720,174720,238060,142130,17790,https://salarydata.info/salary/economist,https://salarydata.info/reports/national/economist-salary-report.pdf
+Medical and Health Services Manager,medical-and-health-services-manager,11-9111,Healthcare,2025,73390,94700,123860,166100,224340,140970,597080,https://salarydata.info/salary/medical-and-health-services-manager,https://salarydata.info/reports/national/medical-and-health-services-manager-salary-report.pdf
+Electrical Engineer,electrical-engineer,17-2071,Engineering,2025,76550,92830,120630,152950,184300,125100,198750,https://salarydata.info/salary/electrical-engineer,https://salarydata.info/reports/national/electrical-engineer-salary-report.pdf
+Data Scientist,data-scientist,15-2051,Technology,2025,67240,85660,120230,158880,199130,126800,262440,https://salarydata.info/salary/data-scientist,https://salarydata.info/reports/national/data-scientist-salary-report.pdf
+Software Engineer,software-engineer,15-1299,Technology,2025,55940,79370,116580,157500,188470,122230,435370,https://salarydata.info/salary/software-engineer,https://salarydata.info/reports/national/software-engineer-salary-report.pdf
+Construction Manager,construction-manager,11-9021,Construction,2025,69690,88550,114990,151640,189440,124360,380360,https://salarydata.info/salary/construction-manager,https://salarydata.info/reports/national/construction-manager-salary-report.pdf
+Art Director,art-director,27-1011,Arts & Media,2025,64900,82480,114850,162640,213050,129440,53070,https://salarydata.info/salary/art-director,
+Administrative Services Manager,administrative-services-manager,11-3012,Management,2025,67100,86460,114130,157420,207720,129870,263960,https://salarydata.info/salary/administrative-services-manager,
+Materials Engineer,materials-engineer,17-2131,Engineering,2025,72300,88080,112860,142720,175720,120250,22770,https://salarydata.info/salary/materials-engineer,
+Marine Engineer,marine-engineer,17-2121,Engineering,2025,83010,99250,112230,137690,173330,124180,8250,https://salarydata.info/salary/marine-engineer,
+Biomedical Engineer,biomedical-engineer,17-2031,Engineering,2025,71850,86980,109370,136600,168180,116890,23480,https://salarydata.info/salary/biomedical-engineer,https://salarydata.info/reports/national/biomedical-engineer-salary-report.pdf
+Logistics Manager,logistics-manager,11-3071,Management,2025,65120,82440,107230,146770,194900,121600,221180,https://salarydata.info/salary/logistics-manager,
+Environmental Engineer,environmental-engineer,17-2081,Engineering,2025,69990,83570,107110,134420,162220,112910,38340,https://salarydata.info/salary/environmental-engineer,
+School Principal,school-principal,11-9032,Education,2025,76280,86040,105870,134630,167770,116100,328330,https://salarydata.info/salary/school-principal,
+Computer Systems Analyst,computer-systems-analyst,15-1211,Technology,2025,67340,82860,105850,134110,167710,114610,519530,https://salarydata.info/salary/computer-systems-analyst,https://salarydata.info/reports/national/computer-systems-analyst-salary-report.pdf
+General and Operations Manager,general-manager,11-1021,Management,2025,50090,72320,105770,167280,253390,134940,3503020,https://salarydata.info/salary/general-manager,https://salarydata.info/reports/national/general-manager-salary-report.pdf
+Statistician,statistician,15-2041,Technology,2025,64000,82220,105650,141490,174050,115700,29030,https://salarydata.info/salary/statistician,
+Personal Financial Advisor,personal-financial-advisor,13-2052,Finance,2025,50190,72440,105070,176790,357020,156670,266800,https://salarydata.info/salary/personal-financial-advisor,https://salarydata.info/reports/national/personal-financial-advisor-salary-report.pdf
+Software QA Analyst,qa-analyst,15-1253,Technology,2025,61440,80310,104300,133180,167010,111490,186740,https://salarydata.info/salary/qa-analyst,https://salarydata.info/reports/national/qa-analyst-salary-report.pdf
+Mechanical Engineer,mechanical-engineer,17-2141,Engineering,2025,73990,84130,104110,132590,164340,113610,296810,https://salarydata.info/salary/mechanical-engineer,https://salarydata.info/reports/national/mechanical-engineer-salary-report.pdf
+Web and Digital Interface Designer,web-and-digital-interface-designer,15-1255,Technology,2025,53750,73290,104000,158820,201550,117490,113330,https://salarydata.info/salary/web-and-digital-interface-designer,https://salarydata.info/reports/national/web-and-digital-interface-designer-salary-report.pdf
+Medical Scientist,medical-scientist,19-1042,Science,2025,64800,79840,103410,139380,177780,116840,172340,https://salarydata.info/salary/medical-scientist,
+Physical Therapist,physical-therapist,29-1123,Healthcare,2025,77140,86160,102760,121160,135140,105280,267330,https://salarydata.info/salary/physical-therapist,https://salarydata.info/reports/national/physical-therapist-salary-report.pdf
+Financial Analyst,financial-analyst,13-2051,Finance,2025,63720,79290,102740,133340,180860,116800,361980,https://salarydata.info/salary/financial-analyst,https://salarydata.info/reports/national/financial-analyst-salary-report.pdf
+Industrial Engineer,industrial-engineer,17-2112,Engineering,2025,74370,83600,102440,129250,159860,109900,365740,https://salarydata.info/salary/industrial-engineer,https://salarydata.info/reports/national/industrial-engineer-salary-report.pdf
+Project Management Specialist,project-manager,13-1082,Management,2025,61580,78440,102320,133100,167970,110740,1066670,https://salarydata.info/salary/project-manager,https://salarydata.info/reports/national/project-manager-salary-report.pdf
+Multimedia Artist and Animator,multimedia-artist-and-animator,27-1014,Arts & Media,2025,58600,75490,102030,139130,177110,112870,19970,https://salarydata.info/salary/multimedia-artist-and-animator,
+Geoscientist,geoscientist,19-2042,Science,2025,59330,75110,101920,139380,200230,116150,23470,https://salarydata.info/salary/geoscientist,
+Management Analyst,management-analyst,13-1111,Management,2025,60640,77950,101860,133370,171640,113790,898280,https://salarydata.info/salary/management-analyst,https://salarydata.info/reports/national/management-analyst-salary-report.pdf
+Civil Engineer,civil-engineer,17-2051,Engineering,2025,68240,79930,100840,129680,163220,108670,367840,https://salarydata.info/salary/civil-engineer,https://salarydata.info/reports/national/civil-engineer-salary-report.pdf
+Psychologist,psychologist,19-3033,Science,2025,55170,73210,100580,135200,180960,112750,75990,https://salarydata.info/salary/psychologist,
+Computer Programmer,computer-programmer,15-1251,Technology,2025,57710,75850,100390,130680,160460,105170,92230,https://salarydata.info/salary/computer-programmer,https://salarydata.info/reports/national/computer-programmer-salary-report.pdf
+Occupational Therapist,occupational-therapist,29-1122,Healthcare,2025,71690,82510,100330,116670,131950,101280,162450,https://salarydata.info/salary/occupational-therapist,https://salarydata.info/reports/national/occupational-therapist-salary-report.pdf
+Network Administrator,network-administrator,15-1244,Technology,2025,62640,78010,99130,126640,155050,103680,314340,https://salarydata.info/salary/network-administrator,https://salarydata.info/reports/national/network-administrator-salary-report.pdf
+Dental Hygienist,dental-hygienist,29-1292,Healthcare,2025,74880,83570,98100,108480,126050,98990,222740,https://salarydata.info/salary/dental-hygienist,https://salarydata.info/reports/national/dental-hygienist-salary-report.pdf
+Speech-Language Pathologist,speech-language-pathologist,29-1127,Healthcare,2025,62900,77730,97870,114570,134160,98170,183390,https://salarydata.info/salary/speech-language-pathologist,https://salarydata.info/reports/national/speech-language-pathologist-salary-report.pdf
+Registered Nurse,registered-nurse,29-1141,Healthcare,2025,68940,80330,97550,112350,137470,101420,3379720,https://salarydata.info/salary/registered-nurse,https://salarydata.info/reports/national/registered-nurse-salary-report.pdf
+Financial Examiner,financial-examiner,13-2061,Finance,2025,56230,70660,94160,129600,174200,106240,67830,https://salarydata.info/salary/financial-examiner,
+Web Developer,web-developer,15-1254,Technology,2025,48100,64230,92650,126230,162290,98770,70190,https://salarydata.info/salary/web-developer,https://salarydata.info/reports/national/web-developer-salary-report.pdf
+Budget Analyst,budget-analyst,13-2031,Finance,2025,62250,75320,91640,114220,136660,96370,47160,https://salarydata.info/salary/budget-analyst,
+Chemist,chemist,19-2031,Science,2025,58460,69460,91240,125550,160830,100450,82770,https://salarydata.info/salary/chemist,
+Producer and Director,producer-and-director,27-2012,Arts & Media,2025,45780,62670,90360,134800,198540,113300,143120,https://salarydata.info/salary/producer-and-director,
+Urban and Regional Planner,urban-planner,19-3051,Science,2025,60010,72020,89320,110030,134490,94750,44230,https://salarydata.info/salary/urban-planner,
+Operations Research Analyst,operations-research-analyst,15-2031,Technology,2025,57060,68360,88940,125990,159910,99730,108510,https://salarydata.info/salary/operations-research-analyst,https://salarydata.info/reports/national/operations-research-analyst-salary-report.pdf
+Commercial and Industrial Designer,commercial-designer,27-1021,Arts & Media,2025,53460,66450,83910,109050,139770,93260,33490,https://salarydata.info/salary/commercial-designer,
+Accountant,accountant,13-2011,Finance,2025,56020,67020,83680,109810,144090,94750,1449500,https://salarydata.info/salary/accountant,https://salarydata.info/reports/national/accountant-salary-report.pdf
+Credit Analyst,credit-analyst,13-2041,Finance,2025,56250,65210,83510,122460,169230,100850,64390,https://salarydata.info/salary/credit-analyst,
+Logistician,logistician,13-1081,Business & Operations,2025,50890,64440,82320,106190,133160,89730,251040,https://salarydata.info/salary/logistician,
+Respiratory Therapist,respiratory-therapist,29-1126,Healthcare,2025,63660,74520,82280,98730,118050,87300,139790,https://salarydata.info/salary/respiratory-therapist,https://salarydata.info/reports/national/respiratory-therapist-salary-report.pdf
+Environmental Scientist,environmental-scientist,19-2041,Science,2025,52520,64490,82220,107970,140010,91680,89250,https://salarydata.info/salary/environmental-scientist,
+Compliance Officer,compliance-officer,13-1041,Finance,2025,48220,61280,80730,109010,133720,88400,417070,https://salarydata.info/salary/compliance-officer,
+Radiologic Technologist,radiologic-technologist,29-2034,Healthcare,2025,55980,64810,80110,98750,118660,83840,230490,https://salarydata.info/salary/radiologic-technologist,https://salarydata.info/reports/national/radiologic-technologist-salary-report.pdf
+Construction Supervisor,construction-supervisor,47-1011,Construction,2025,53280,63400,79920,101460,128260,86450,812210,https://salarydata.info/salary/construction-supervisor,
+Market Research Analyst,market-research-analyst,13-1161,Business & Operations,2025,43390,58350,78760,108310,155480,89490,899580,https://salarydata.info/salary/market-research-analyst,
+Cost Estimator,cost-estimator,13-1051,Business & Operations,2025,48530,61150,78740,101850,130820,85390,224220,https://salarydata.info/salary/cost-estimator,
+Securities Sales Agent,securities-sales-agent,41-3031,Finance,2025,48040,56540,78660,129950,212880,109150,489570,https://salarydata.info/salary/securities-sales-agent,
+Claims Adjuster,claims-adjuster,13-1031,Finance,2025,48850,61160,78000,98030,117040,80470,324230,https://salarydata.info/salary/claims-adjuster,
+Editor,editor,27-3041,Arts & Media,2025,41250,57300,77920,106100,153700,90060,91690,https://salarydata.info/salary/editor,
+Purchasing Agent,purchasing-agent,13-1020,Business & Operations,2025,48380,60800,77710,100820,128870,83770,491430,https://salarydata.info/salary/purchasing-agent,
+Instructional Coordinator,instructional-coordinator,25-9031,Education,2025,47980,60780,77440,98820,121670,80920,227760,https://salarydata.info/salary/instructional-coordinator,
+Writer and Author,writer-and-author,27-3043,Arts & Media,2025,44310,58230,76910,101950,139870,86090,47940,https://salarydata.info/salary/writer-and-author,
+Loan Officer,loan-officer,13-2072,Finance,2025,39430,52730,76690,104080,153180,87790,274330,https://salarydata.info/salary/loan-officer,
+Executive Assistant,executive-assistant,43-6011,Administrative & Office,2025,50560,61390,76590,94390,109850,79140,459910,https://salarydata.info/salary/executive-assistant,
+Dietitian and Nutritionist,dietitian-and-nutritionist,29-1031,Healthcare,2025,49090,63080,76400,89340,103720,77130,77570,https://salarydata.info/salary/dietitian-and-nutritionist,https://salarydata.info/reports/national/dietitian-and-nutritionist-salary-report.pdf
+Computer Network Support Specialist,computer-network-support-specialist,15-1231,Technology,2025,47120,58240,76220,98750,127780,81870,146190,https://salarydata.info/salary/computer-network-support-specialist,
+Police Officer,police-officer,33-3051,Protective Services,2025,47510,59290,76210,97600,115120,79200,670520,https://salarydata.info/salary/police-officer,
+Human Resources Specialist,human-resources-specialist,13-1071,Management,2025,47180,58610,75940,99380,128720,81990,912430,https://salarydata.info/salary/human-resources-specialist,
+Public Relations Specialist,public-relations-specialist,27-3031,Business & Operations,2025,44110,56260,74750,100370,135150,84120,283380,https://salarydata.info/salary/public-relations-specialist,
+Real Estate Broker,real-estate-broker,41-9021,Business & Operations,2025,37110,46480,73220,103360,143300,83950,46100,https://salarydata.info/salary/real-estate-broker,
+Sales Representative,sales-representative,41-4012,Business & Operations,2025,39090,50470,72080,99640,137550,82530,1238190,https://salarydata.info/salary/sales-representative,
+Secondary School Teacher,secondary-school-teacher,25-2031,Education,2025,48780,59980,72040,92570,107600,76320,1065210,https://salarydata.info/salary/secondary-school-teacher,https://salarydata.info/reports/national/secondary-school-teacher-salary-report.pdf
+Property and Real Estate Manager,property-manager,11-9141,Management,2025,41010,50720,69990,97910,139680,83710,311180,https://salarydata.info/salary/property-manager,
+Food Service Manager,food-service-manager,11-9051,Food Service,2025,45960,56870,69390,86800,107640,74880,238430,https://salarydata.info/salary/food-service-manager,
+Training and Development Specialist,training-specialist,13-1151,Business & Operations,2025,38760,50110,69280,95050,123250,75550,458300,https://salarydata.info/salary/training-specialist,
+Librarian,librarian,25-4022,Education,2025,43660,56310,68270,84480,103990,72840,133790,https://salarydata.info/salary/librarian,
+Interior Designer,interior-designer,27-1025,Arts & Media,2025,41420,51840,67190,85740,114140,74540,71500,https://salarydata.info/salary/interior-designer,
+Special Education Teacher,special-education-teacher,25-2052,Education,2025,49350,59710,65120,80280,103010,72650,260870,https://salarydata.info/salary/special-education-teacher,
+Judicial Law Clerk,judicial-law-clerk,23-1012,Legal,2025,46180,52870,64920,80420,113140,72950,13290,https://salarydata.info/salary/judicial-law-clerk,
+Industrial Machinery Mechanic,industrial-machinery-mechanic,49-9041,Maintenance & Repair,2025,46120,55010,64520,78780,95170,68460,439640,https://salarydata.info/salary/industrial-machinery-mechanic,
+Licensed Practical Nurse,licensed-practical-nurse,29-2061,Healthcare,2025,49740,59000,64400,76030,83440,67050,648410,https://salarydata.info/salary/licensed-practical-nurse,https://salarydata.info/reports/national/licensed-practical-nurse-salary-report.pdf
+Middle School Teacher,middle-school-teacher,25-2022,Education,2025,48080,58530,64370,80490,102540,72030,620090,https://salarydata.info/salary/middle-school-teacher,
+School Counselor,school-counselor,21-1012,Education,2025,45020,51270,64330,82870,104770,71430,353310,https://salarydata.info/salary/school-counselor,
+Elementary School Teacher,elementary-school-teacher,25-2021,Education,2025,47960,57710,63970,81450,104340,72650,1388390,https://salarydata.info/salary/elementary-school-teacher,https://salarydata.info/reports/national/elementary-school-teacher-salary-report.pdf
+Plumber,plumber,47-2152,Construction,2025,44150,50190,63800,85110,108420,72170,465840,https://salarydata.info/salary/plumber,https://salarydata.info/reports/national/plumber-salary-report.pdf
+Electrician,electrician,47-2111,Construction,2025,42640,49430,63190,83940,108510,71490,757220,https://salarydata.info/salary/electrician,https://salarydata.info/reports/national/electrician-salary-report.pdf
+Graphic Designer,graphic-designer,27-1024,Arts & Media,2025,39520,49040,62960,81830,104910,70560,197830,https://salarydata.info/salary/graphic-designer,https://salarydata.info/reports/national/graphic-designer-salary-report.pdf
+Medical Laboratory Technologist,medical-laboratory-technologist,29-2010,Healthcare,2025,38910,47650,62930,81450,100990,67350,332940,https://salarydata.info/salary/medical-laboratory-technologist,https://salarydata.info/reports/national/medical-laboratory-technologist-salary-report.pdf
+Paralegal,paralegal,23-2011,Legal,2025,44740,50340,62890,80080,101500,69700,392880,https://salarydata.info/salary/paralegal,https://salarydata.info/reports/national/paralegal-salary-report.pdf
+Kindergarten Teacher,kindergarten-teacher,25-2012,Education,2025,46990,52180,62680,79910,101830,69370,108870,https://salarydata.info/salary/kindergarten-teacher,
+Chef,chef,35-1011,Food Service,2025,37900,48440,62470,78750,98560,66700,200040,https://salarydata.info/salary/chef,
+Tax Examiner,tax-examiner,13-2081,Finance,2025,42000,49450,62370,83390,114550,70520,56610,https://salarydata.info/salary/tax-examiner,
+Insurance Sales Agent,insurance-sales-agent,41-3021,Finance,2025,37330,46870,62280,96950,138140,81480,479100,https://salarydata.info/salary/insurance-sales-agent,
+Computer User Support Specialist,computer-user-support-specialist,15-1232,Technology,2025,40980,49000,61860,79040,100540,67330,717190,https://salarydata.info/salary/computer-user-support-specialist,https://salarydata.info/reports/national/computer-user-support-specialist-salary-report.pdf
+Diesel Mechanic,diesel-mechanic,49-3031,Maintenance & Repair,2025,44530,50540,61770,75470,88740,64320,289960,https://salarydata.info/salary/diesel-mechanic,
+HVAC Technician,hvac-technician,49-9021,Maintenance & Repair,2025,40050,48360,61010,77060,95210,64780,409670,https://salarydata.info/salary/hvac-technician,https://salarydata.info/reports/national/hvac-technician-salary-report.pdf
+Carpenter,carpenter,47-2031,Construction,2025,40410,48510,60580,76830,99910,65630,670090,https://salarydata.info/salary/carpenter,https://salarydata.info/reports/national/carpenter-salary-report.pdf
+Social Worker,social-worker,21-1023,Healthcare,2025,39740,47070,60280,79730,104170,68030,132810,https://salarydata.info/salary/social-worker,
+Construction Equipment Operator,construction-equipment-operator,47-2073,Construction,2025,42190,48680,59850,77170,101090,66290,478090,https://salarydata.info/salary/construction-equipment-operator,
+Mental Health Counselor,mental-health-counselor,21-1018,Healthcare,2025,38940,47100,59350,76530,97590,64440,491930,https://salarydata.info/salary/mental-health-counselor,
+Firefighter,firefighter,33-2011,Protective Services,2025,34910,44490,59280,77250,101040,63630,345990,https://salarydata.info/salary/firefighter,
+Correctional Officer,correctional-officer,33-3012,Protective Services,2025,42760,48640,58940,75850,93220,63630,380500,https://salarydata.info/salary/correctional-officer,
+Machinist,machinist,51-4041,Manufacturing,2025,39200,47570,58750,67700,80010,59320,287050,https://salarydata.info/salary/machinist,
+Title Examiner,title-examiner,23-2093,Legal,2025,38170,47420,58650,74810,90830,62350,48580,https://salarydata.info/salary/title-examiner,
+Truck Driver,truck-driver,53-3032,Transportation,2025,40140,47960,58640,69120,79380,59710,2062040,https://salarydata.info/salary/truck-driver,
+Audio and Video Technician,audio-and-video-technician,27-4011,Arts & Media,2025,37990,46390,58100,77560,100650,64630,70230,https://salarydata.info/salary/audio-and-video-technician,
+Cement Mason,cement-mason,47-2051,Construction,2025,39190,47010,57020,66870,85480,60050,206170,https://salarydata.info/salary/cement-mason,
+Welder,welder,51-4121,Manufacturing,2025,39240,46790,53750,63010,77530,56760,416210,https://salarydata.info/salary/welder,
+Real Estate Sales Agent,real-estate-agent,41-9022,Business & Operations,2025,32970,40040,52830,82020,123590,69510,193370,https://salarydata.info/salary/real-estate-agent,https://salarydata.info/reports/national/real-estate-agent-salary-report.pdf
+Medical Records Specialist,medical-records-specialist,29-2072,Healthcare,2025,37000,43490,51140,64820,81150,56790,194720,https://salarydata.info/salary/medical-records-specialist,
+Bookkeeper,bookkeeper,43-3031,Administrative & Office,2025,36000,43520,50670,61470,74550,53560,1373680,https://salarydata.info/salary/bookkeeper,
+Automotive Service Technician,automotive-service-technician,49-3023,Maintenance & Repair,2025,34660,38900,50620,70430,81790,56420,704640,https://salarydata.info/salary/automotive-service-technician,
+Maintenance and Repair Worker,maintenance-and-repair-worker,49-9071,Maintenance & Repair,2025,35350,40840,49590,62620,77180,53780,1529700,https://salarydata.info/salary/maintenance-and-repair-worker,
+Painter,painter,47-2141,Construction,2025,37440,44640,49400,61660,78810,55420,225190,https://salarydata.info/salary/painter,
+Quality Control Inspector,quality-control-inspector,51-9061,Manufacturing,2025,35510,39890,48570,61440,77860,53450,597370,https://salarydata.info/salary/quality-control-inspector,
+Dental Assistant,dental-assistant,31-9091,Healthcare,2025,37130,44340,48070,58090,62250,50200,387790,https://salarydata.info/salary/dental-assistant,https://salarydata.info/reports/national/dental-assistant-salary-report.pdf
+Bus Driver,bus-driver,53-3051,Transportation,2025,29240,38650,47920,58430,65730,48430,402930,https://salarydata.info/salary/bus-driver,
+Administrative Assistant,administrative-assistant,43-6014,Administrative & Office,2025,33280,38830,47540,58000,66350,49350,1706790,https://salarydata.info/salary/administrative-assistant,
+Fitness Trainer,fitness-trainer,39-9031,Personal Care & Service,2025,28800,35280,47160,61730,83100,52420,322930,https://salarydata.info/salary/fitness-trainer,
+Construction Laborer,construction-laborer,47-2061,Construction,2025,35090,38620,47120,59740,78090,52030,1096780,https://salarydata.info/salary/construction-laborer,
+Rehabilitation Counselor,rehabilitation-counselor,21-1015,Healthcare,2025,35060,38770,46850,59260,77170,51820,94740,https://salarydata.info/salary/rehabilitation-counselor,
+Tutor,tutor,25-3021,Education,2025,30050,36380,46800,63210,92840,54740,332110,https://salarydata.info/salary/tutor,
+Forklift Operator,forklift-operator,53-7051,Transportation,2025,36840,40030,46420,54770,62520,48370,774420,https://salarydata.info/salary/forklift-operator,
+Medical Secretary,medical-secretary,43-6013,Administrative & Office,2025,35930,38570,45930,50580,60530,46800,961610,https://salarydata.info/salary/medical-secretary,
+Pharmacy Technician,pharmacy-technician,29-2052,Healthcare,2025,36020,37850,45750,49990,61040,46620,471680,https://salarydata.info/salary/pharmacy-technician,https://salarydata.info/reports/national/pharmacy-technician-salary-report.pdf
+Medical Assistant,medical-assistant,31-9092,Healthcare,2025,36050,38470,45690,49180,59310,46120,817870,https://salarydata.info/salary/medical-assistant,https://salarydata.info/reports/national/medical-assistant-salary-report.pdf
+Phlebotomist,phlebotomist,31-9097,Healthcare,2025,35780,38190,45230,48930,58780,45520,143540,https://salarydata.info/salary/phlebotomist,
+Office Clerk,office-clerk,43-9061,Administrative & Office,2025,30310,36350,45010,54300,64680,46420,2464940,https://salarydata.info/salary/office-clerk,
+Delivery Driver,delivery-driver,53-3033,Transportation,2025,30800,37270,44860,52310,80310,48770,983300,https://salarydata.info/salary/delivery-driver,
+Customer Service Representative,customer-service-representative,43-4051,Administrative & Office,2025,31750,36870,44770,51780,63590,46590,2595750,https://salarydata.info/salary/customer-service-representative,
+Emergency Medical Technician (EMT),emt,29-2042,Healthcare,2025,34130,37960,44470,50100,62500,46830,180510,https://salarydata.info/salary/emt,https://salarydata.info/reports/national/emt-salary-report.pdf
+Bank Teller,bank-teller,43-3071,Finance,2025,34360,37040,43030,46580,49680,42350,329480,https://salarydata.info/salary/bank-teller,
+Nursing Assistant (CNA),nursing-assistant,31-1131,Healthcare,2025,33940,37260,42260,47220,51980,42700,1448910,https://salarydata.info/salary/nursing-assistant,
+Substitute Teacher,substitute-teacher,25-3031,Education,2025,28560,34170,41670,54890,65790,46420,524770,https://salarydata.info/salary/substitute-teacher,
+Warehouse Worker,warehouse-worker,53-7062,Transportation,2025,31270,36090,40240,46920,55140,42260,2950280,https://salarydata.info/salary/warehouse-worker,
+Landscaper & Groundskeeper,landscaper,37-3011,Personal Care & Service,2025,31150,36190,39150,46830,56730,42290,952640,https://salarydata.info/salary/landscaper,
+Preschool Teacher,preschool-teacher,25-2011,Education,2025,28990,34530,38140,47550,61390,43030,478780,https://salarydata.info/salary/preschool-teacher,
+Security Guard,security-guard,33-9032,Protective Services,2025,30210,35210,38020,46200,58840,42470,1283470,https://salarydata.info/salary/security-guard,
+Receptionist,receptionist,43-4171,Administrative & Office,2025,28760,33960,38010,45130,49950,39460,910180,https://salarydata.info/salary/receptionist,
+Restaurant Cook,restaurant-cook,35-2014,Food Service,2025,28700,34010,37390,44620,47900,38730,1409890,https://salarydata.info/salary/restaurant-cook,
+Stocker and Order Filler,stocker,53-7065,Transportation,2025,30110,34450,37330,44650,49260,39540,2833810,https://salarydata.info/salary/stocker,
+Baker,baker,51-3011,Food Service,2025,28120,32660,37160,44360,49020,38480,236200,https://salarydata.info/salary/baker,
+Janitor,janitor,37-2011,Personal Care & Service,2025,28640,32240,36840,44060,50270,38760,2209760,https://salarydata.info/salary/janitor,
+Teaching Assistant,teaching-assistant,25-9045,Education,2025,27150,31060,36780,45360,50040,38290,1420350,https://salarydata.info/salary/teaching-assistant,
+Home Health and Personal Care Aide,home-health-aide,31-1120,Healthcare,2025,27040,31920,35800,39470,45040,36120,4305810,https://salarydata.info/salary/home-health-aide,
+Hairdresser & Cosmetologist,hairdresser,39-5012,Personal Care & Service,2025,27040,30120,35790,48830,71190,43960,305710,https://salarydata.info/salary/hairdresser,
+Housekeeper,housekeeper,37-2012,Personal Care & Service,2025,27640,30350,35510,39590,48570,37080,860670,https://salarydata.info/salary/housekeeper,
+Retail Salesperson,retail-salesperson,41-2031,Retail & Sales,2025,27210,29900,35410,38670,47890,37310,3897860,https://salarydata.info/salary/retail-salesperson,
+Waiter and Waitress,waiter-waitress,35-3031,Food Service,2025,18100,27750,35230,47110,64720,40060,2270910,https://salarydata.info/salary/waiter-waitress,
+Childcare Worker,childcare-worker,39-9011,Education,2025,24260,29360,34980,38570,46010,35030,518910,https://salarydata.info/salary/childcare-worker,
+Bartender,bartender,35-3011,Food Service,2025,20110,27400,34340,47570,73770,40790,756390,https://salarydata.info/salary/bartender,
+Cashier,cashier,41-2011,Retail & Sales,2025,24530,28720,32880,36330,40410,33180,3089410,https://salarydata.info/salary/cashier,
+Fast Food and Counter Worker,fast-food-worker,35-3023,Food Service,2025,22840,27700,31200,36070,42650,32150,3854050,https://salarydata.info/salary/fast-food-worker,
