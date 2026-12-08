@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this dataset in research, journalism, or articles, please cite SalaryData.info."
+type: dataset
+title: "U.S. H-1B Employer and Occupation Salary Dataset (FY2026 / BLS 2025)"
+authors:
+  - name: "SalaryData"
+    website: "https://salarydata.info"
+date-released: "2026-12-07"
+url: "https://salarydata.info/h1b-report"
+license: CC-BY-4.0
+keywords:
+  - h1b
+  - salary-data
+  - bls-oews
+  - labor-economics
+  - cost-of-living
+  - bea-rpp
+  - compensation
